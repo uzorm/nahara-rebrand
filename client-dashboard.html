@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nahara | dashboard</title>
+    <link href="./dist/output.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+</head>
+
+<body>
+    <div class="bg-black text-white">
+
+
+        <nav class="flex items-center justify-between px-6 lg:px-16 py-4">
+
+            <!-- Logo -->
+            <div class="flex items-center gap-2">
+
+                <div class="w-8 h-8 rounded-lg bg-[#ff6b4a] flex items-center justify-center text-xs font-bold">
+                    N
+                </div>
+                <h1 class="text-lg font-semibold">
+                    <a href="index.html">Nahara</a>
+                </h1>
+
+            </div>
+
+            <!-- Right Side -->
+            <div class="flex items-center gap-8">
+
+                <ul class="hidden md:flex items-center gap-10 text-gray-300">
+                    <li class="hover:text-white"><a href="service.html">Services</a></li>
+                    <li class="hover:text-white"><a href="work.html">Work</a></li>
+                    <li class="hover:text-white"><a href="about.html">About</a></li>
+                    <li class="hover:text-white"><a href="contact.html">Contact</a></li>
+                </ul>
+
+                <button class="hidden md:block text-[#ff6b4a] px-5 py-2 rounded-md font-medium border border-[#ff6b4a]">
+                    <a href="login.html"> Get Started</a>
+                </button>
+
+
+                <button id="menu-btn" class="md:hidden text-2xl">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+            </div>
+
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden flex flex-col gap-6 px-6 pb-6 text-gray-300">
+
+                <a href="service.html" class="hover:text-white">Services</a>
+                <a href="work.html" class="hover:text-white">Work</a>
+                <a href="about.html" class="hover:text-white">About</a>
+                <a href="contact.html" class="hover:text-white">Contact</a>
+
+                <button class=" text-[#ff6b4a]
+        py-2 px-5 rounded-md font-medium border border-[#ff6b4a]">
+                    <a href="login.html">Get Started</a>
+                </button>
+
+            </div>
+
+        </nav>
+    </div>
+
+    <main class="p-4 sm:p-6 lg:p-8">
+
+        <!-- TOP CARD -->
+        <section class="bg-white border border-[#e7e7e7] rounded-3xl p-6 sm:p-8 shadow-sm">
+            <div class="grid lg:grid-cols-[1fr_280px] gap-8 lg:gap-10 items-center">
+                <div>
+                    <div class="flex flex-wrap items-center gap-3 sm:gap-5 mb-5 sm:mb-6">
+                        <span class="bg-[#22c55e] text-white text-sm font-semibold px-4 sm:px-5 py-2 rounded-md">On
+                            Track</span>
+                        <div class="flex items-center gap-2 sm:gap-3 text-gray-500">
+                            <i class="fa-regular fa-calendar text-sm"></i>
+                            <span class="text-[13px] sm:text-[15px]">Jan 15 - Apr 30, 2024</span>
+                        </div>
+                    </div>
+                    <h1
+                        class="text-[28px] sm:text-[38px] lg:text-[52px] leading-tight font-bold text-black mb-6 sm:mb-8">
+                        Ekemart E-commerce Platform
+                    </h1>
+                    <div class="flex items-center gap-4 sm:gap-5">
+                        <div class="flex -space-x-3">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=400&auto=format&fit=crop"
+                                class="w-10 h-10 sm:w-12 sm:h-12 rounded-full border-4 border-white object-cover">
+                            <div
+                                class="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-black text-white border-4 border-white flex items-center justify-center text-sm font-semibold">
+                                2</div>
+                            <div
+                                class="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-[#f3f3f3] border-4 border-white flex items-center justify-center text-sm font-semibold text-gray-700">
+                                +3</div>
+                        </div>
+                        <div>
+                            <h3 class="text-[17px] sm:text-[20px] font-semibold text-black">Amara O.</h3>
+                            <p class="text-gray-500 text-sm sm:text-base">Project Manager</p>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="lg:border-l border-t lg:border-t-0 border-[#ececec] pt-6 lg:pt-0 lg:pl-10 flex flex-col items-center justify-center">
+                    <p class="uppercase tracking-[0.25em] text-gray-400 text-[11px] font-semibold mb-4">Target Launch
+                    </p>
+                    <h3 class="text-[36px] sm:text-[42px] font-bold text-black mb-6 sm:mb-8">April 30</h3>
+                    <div
+                        class="relative w-36 h-36 sm:w-40 sm:h-40 rounded-full border-[10px] border-[#ececec] flex items-center justify-center">
+                        <div
+                            class="absolute inset-0 rounded-full border-[10px] border-transparent border-t-[#ff6b4a] border-r-[#ff6b4a] rotate-[35deg]">
+                        </div>
+                        <span class="text-[30px] sm:text-[34px] font-bold text-black">68%</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TIMELINE -->
+        <section
+            class="bg-white border border-[#e8e8e8] rounded-3xl mt-6 sm:mt-8 p-5 sm:p-6 lg:p-8 shadow-sm overflow-hidden">
+            <p
+                class="uppercase tracking-[0.22em] sm:tracking-[0.28em] text-gray-400 text-[10px] sm:text-[11px] font-semibold mb-10 sm:mb-16">
+                Project Timeline</p>
+            <div class="relative">
+                <div class="hidden lg:block absolute top-5 left-0 right-0 h-[2px] bg-[#ececec]"></div>
+                <div class="hidden lg:block absolute top-5 left-0 w-[58%] h-[2px] bg-[#ffb7a5]"></div>
+                <!-- MOBILE -->
+                <div class="flex flex-col gap-8 lg:hidden">
+                    <div class="flex items-start gap-4">
+                        <div class="flex flex-col items-center">
+                            <div
+                                class="w-10 h-10 rounded-full bg-[#22c55e] text-white flex items-center justify-center shadow shrink-0">
+                                <i class="fa-solid fa-check text-sm"></i>
+                            </div>
+                            <div class="w-[2px] h-12 bg-[#22c55e]/30 mt-2"></div>
+                        </div>
+                        <div class="pt-1">
+                            <h3 class="font-semibold text-black text-[17px] sm:text-[20px]">Discovery</h3>
+                            <p class="uppercase text-gray-400 text-[11px] mt-1">Completed</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="flex flex-col items-center">
+                            <div
+                                class="w-10 h-10 rounded-full bg-[#22c55e] text-white flex items-center justify-center shadow shrink-0">
+                                <i class="fa-solid fa-check text-sm"></i>
+                            </div>
+                            <div class="w-[2px] h-12 bg-[#22c55e]/30 mt-2"></div>
+                        </div>
+                        <div class="pt-1">
+                            <h3 class="font-semibold text-black text-[17px] sm:text-[20px]">Design</h3>
+                            <p class="uppercase text-gray-400 text-[11px] mt-1">Completed</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="flex flex-col items-center">
+                            <div
+                                class="w-14 h-14 rounded-full bg-[#ff6b4a] text-white flex items-center justify-center border-[6px] border-[#ffe4dd] shadow-lg shadow-[#ff6b4a]/20 shrink-0">
+                                <span class="font-bold text-sm">65%</span>
+                            </div>
+                            <div class="w-[2px] h-12 bg-[#ffb7a5] mt-2"></div>
+                        </div>
+                        <div class="pt-2">
+                            <h3 class="font-bold text-black text-[18px] sm:text-[24px]">Development</h3>
+                            <p class="uppercase text-[#ff6b4a] text-[11px] mt-1 font-semibold">In Progress</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="flex flex-col items-center">
+                            <div
+                                class="w-10 h-10 rounded-full bg-[#f5f5f5] text-gray-400 border border-[#e5e5e5] flex items-center justify-center shrink-0">
+                                4</div>
+                            <div class="w-[2px] h-12 bg-[#ececec] mt-2"></div>
+                        </div>
+                        <div class="pt-1">
+                            <h3 class="font-semibold text-gray-500 text-[17px] sm:text-[20px]">QA Testing</h3>
+                            <p class="uppercase text-gray-300 text-[11px] mt-1">Upcoming</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div
+                            class="w-10 h-10 rounded-full bg-[#f5f5f5] text-gray-400 border border-[#e5e5e5] flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-rocket text-xs"></i>
+                        </div>
+                        <div class="pt-1">
+                            <h3 class="font-semibold text-gray-500 text-[17px] sm:text-[20px]">Launch</h3>
+                            <p class="uppercase text-gray-300 text-[11px] mt-1">Upcoming</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- DESKTOP -->
+                <div class="hidden lg:grid grid-cols-5 relative z-10">
+                    <div>
+                        <div
+                            class="w-10 h-10 rounded-full bg-[#22c55e] text-white flex items-center justify-center mb-4 shadow">
+                            <i class="fa-solid fa-check text-sm"></i>
+                        </div>
+                        <h3 class="font-semibold text-black text-[20px]">Discovery</h3>
+                        <p class="uppercase text-gray-400 text-[11px] mt-1">Completed</p>
+                    </div>
+                    <div class="text-center">
+                        <div
+                            class="w-10 h-10 rounded-full bg-[#22c55e] text-white flex items-center justify-center mb-4 mx-auto shadow">
+                            <i class="fa-solid fa-check text-sm"></i>
+                        </div>
+                        <h3 class="font-semibold text-black text-[20px]">Design</h3>
+                        <p class="uppercase text-gray-400 text-[11px] mt-1">Completed</p>
+                    </div>
+                    <div class="text-center">
+                        <div
+                            class="w-14 h-14 rounded-full bg-[#ff6b4a] text-white flex items-center justify-center mb-4 mx-auto border-[6px] border-[#ffe4dd] shadow-lg shadow-[#ff6b4a]/20">
+                            <span class="font-bold">65%</span>
+                        </div>
+                        <h3 class="font-bold text-black text-[24px]">Development</h3>
+                        <p class="uppercase text-[#ff6b4a] text-[11px] mt-1 font-semibold">In Progress</p>
+                    </div>
+                    <div class="text-center">
+                        <div
+                            class="w-10 h-10 rounded-full bg-[#f5f5f5] text-gray-400 border border-[#e5e5e5] flex items-center justify-center mb-4 mx-auto">
+                            4</div>
+                        <h3 class="font-semibold text-gray-500 text-[20px]">QA Testing</h3>
+                        <p class="uppercase text-gray-300 text-[11px] mt-1">Upcoming</p>
+                    </div>
+                    <div class="text-right">
+                        <div
+                            class="w-10 h-10 rounded-full bg-[#f5f5f5] text-gray-400 border border-[#e5e5e5] flex items-center justify-center mb-4 ml-auto">
+                            <i class="fa-solid fa-rocket text-xs"></i>
+                        </div>
+                        <h3 class="font-semibold text-gray-500 text-[20px]">Launch</h3>
+                        <p class="uppercase text-gray-300 text-[11px] mt-1">Upcoming</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- MAIN CONTENT — KEY FIX: single col mobile, two col lg+ -->
+        <div class="grid grid-cols-1 lg:grid-cols-[1fr_340px] gap-6 mt-8 lg:mt-10">
+
+            <!-- LEFT -->
+            <div class="min-w-0">
+                <div class="flex items-center justify-between mb-5">
+                    <h2 class="text-[16px] sm:text-[18px] font-semibold text-black flex items-center gap-2 sm:gap-3">
+                        <span class="text-[#FF6B4A]"><i class="fa-solid fa-bolt"></i></span>
+                        Current Sprint: Beta Features
+                    </h2>
+                    <button
+                        class="text-[11px] sm:text-[12px] uppercase tracking-[0.12em] text-[#FF6B4A] font-semibold whitespace-nowrap ml-2">View
+                        All Tasks</button>
+                </div>
+
+                <!-- TASK GRID — 1 col mobile, 2 col sm+ -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="bg-white border border-[#E9E9E9] rounded-[10px] p-5 relative overflow-hidden">
+                        <div class="absolute left-0 top-0 bottom-0 w-[4px] bg-[#FF6B4A]"></div>
+                        <div class="flex items-start justify-between gap-2 mb-5">
+                            <span
+                                class="bg-[#FFF1EC] text-[#FF6B4A] text-[10px] font-bold px-3 py-1 rounded-sm uppercase shrink-0">In
+                                Progress</span>
+                            <p class="text-[11px] uppercase tracking-[0.05em] text-gray-400 font-semibold text-right">
+                                Due Tomorrow</p>
+                        </div>
+                        <h3 class="text-[16px] sm:text-[17px] font-semibold text-black mb-2">Stripe Payment Gateway</h3>
+                        <p class="text-[14px] text-gray-500 leading-relaxed">Integration of checkout flow and webhook
+                            listeners.</p>
+                        <div class="mt-6 flex items-center gap-3">
+                            <img src="https://i.pravatar.cc/40?img=12"
+                                class="w-8 h-8 rounded-full object-cover shrink-0">
+                            <div class="flex-1 h-[4px] bg-[#ECECEC] rounded-full">
+                                <div class="w-[72%] h-full bg-[#FF6B4A] rounded-full"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-[#FCFCFC] border border-[#E9E9E9] rounded-[10px] p-5">
+                        <div class="flex items-start justify-between gap-2 mb-5">
+                            <span
+                                class="bg-[#E9FFF0] text-[#2DBE60] text-[10px] font-bold px-3 py-1 rounded-sm uppercase shrink-0">✓
+                                Complete</span>
+                            <p class="text-[11px] uppercase tracking-[0.05em] text-gray-400 font-semibold">Done</p>
+                        </div>
+                        <h3 class="text-[16px] sm:text-[17px] font-semibold text-[#B5B5B5] mb-2 line-through">Product
+                            Listing Page</h3>
+                        <p class="text-[14px] text-gray-400 leading-relaxed">Grid layout implementation and filter
+                            logic.</p>
+                    </div>
+                    <div class="bg-white border border-[#E9E9E9] rounded-[10px] p-5 relative overflow-hidden">
+                        <div class="absolute left-0 top-0 bottom-0 w-[4px] bg-[#FF6B4A]"></div>
+                        <div class="flex items-start justify-between gap-2 mb-5">
+                            <span
+                                class="bg-[#FFF1EC] text-[#FF6B4A] text-[10px] font-bold px-3 py-1 rounded-sm uppercase shrink-0">Needs
+                                Approval</span>
+                            <p class="text-[11px] uppercase tracking-[0.05em] text-gray-400 font-semibold text-right">
+                                Sign-off Needed</p>
+                        </div>
+                        <h3 class="text-[16px] sm:text-[17px] font-semibold text-black mb-2">User Authentication</h3>
+                        <p class="text-[14px] text-gray-500 leading-relaxed">JWT implementation and social login
+                            providers.</p>
+                        <div class="mt-6 flex items-center justify-between">
+                            <img src="https://i.pravatar.cc/40?img=32" class="w-8 h-8 rounded-full object-cover">
+                            <button
+                                class="bg-[#FF6B4A] hover:bg-[#ff5d39] transition text-white text-[12px] font-semibold uppercase px-4 py-2 rounded-sm">Review</button>
+                        </div>
+                    </div>
+                    <div class="bg-[#FCFCFC] border border-dashed border-[#D9D9D9] rounded-[10px] p-5">
+                        <div class="mb-5"><span
+                                class="bg-[#F2F2F2] text-[#9A9A9A] text-[10px] font-bold px-3 py-1 rounded-sm uppercase">Queued</span>
+                        </div>
+                        <h3 class="text-[16px] sm:text-[17px] font-semibold text-[#9B9B9B] mb-2">Mobile Responsiveness
+                            QA</h3>
+                        <p class="text-[14px] text-gray-400 leading-relaxed">Testing on iOS and Android devices.</p>
+                    </div>
+                </div>
+
+                <!-- RECENT DELIVERABLES -->
+                <div class="mt-6 sm:mt-7 bg-white border border-[#E9E9E9] rounded-[12px] overflow-hidden">
+                    <div class="h-[62px] border-b border-[#EEEEEE] px-5 sm:px-6 flex items-center justify-between">
+                        <h3 class="text-[12px] sm:text-[13px] uppercase tracking-[0.15em] font-bold text-[#202020]">
+                            Recent Deliverables</h3>
+                        <button class="text-[11px] uppercase tracking-[0.08em] text-gray-400 font-semibold">View
+                            All</button>
+                    </div>
+                    <div
+                        class="px-5 sm:px-6 py-4 sm:py-5 border-b border-[#F2F2F2] flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                        <div class="flex items-center gap-3 sm:gap-4 min-w-0">
+                            <div
+                                class="w-10 h-10 sm:w-11 sm:h-11 rounded-md bg-[#FFF2ED] flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-file-pdf text-[#FF6B4A]"></i>
+                            </div>
+                            <div class="min-w-0">
+                                <h4 class="font-semibold text-[15px] sm:text-[16px] text-black truncate">
+                                    Wireframes_v2.pdf</h4>
+                                <p class="text-gray-400 text-sm mt-0.5">Amara O. · 2 days ago</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3 sm:gap-5">
+                            <span
+                                class="bg-[#E9FFF0] text-[#2DBE60] text-[11px] font-bold px-3 sm:px-4 py-2 rounded-sm uppercase">Approved</span>
+                            <button class="text-gray-300"><i class="fa-solid fa-download"></i></button>
+                        </div>
+                    </div>
+                    <div
+                        class="px-5 sm:px-6 py-4 sm:py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                        <div class="flex items-center gap-3 sm:gap-4 min-w-0">
+                            <div
+                                class="w-10 h-10 sm:w-11 sm:h-11 rounded-md bg-[#FFF2ED] flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-file-lines text-[#FF6B4A]"></i>
+                            </div>
+                            <div class="min-w-0">
+                                <h4 class="font-semibold text-[15px] sm:text-[16px] text-black truncate">
+                                    Homepage_Copy_Draft.docx</h4>
+                                <p class="text-gray-400 text-sm mt-0.5">Content Team · 4 hours ago</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3 sm:gap-4 flex-wrap">
+                            <span
+                                class="bg-[#FFF1EC] text-[#FF6B4A] text-[11px] font-bold px-3 sm:px-4 py-2 rounded-sm uppercase whitespace-nowrap">Needs
+                                Approval</span>
+                            <button
+                                class="bg-[#FF6B4A] hover:bg-[#ff5d39] transition text-white text-[11px] font-bold uppercase px-4 sm:px-5 py-2 rounded-sm whitespace-nowrap">Review</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RIGHT SIDEBAR -->
+            <div class="flex flex-col gap-6 sm:gap-7 min-w-0">
+                <!-- ACTION ITEMS -->
+                <div class="bg-black rounded-[12px] p-5 sm:p-6 text-white shadow-lg">
+                    <h3
+                        class="text-[12px] sm:text-[13px] uppercase tracking-[0.2em] text-gray-400 font-bold mb-5 sm:mb-6">
+                        Action Items</h3>
+                    <div class="border border-[#4A1B12] bg-[#1A0906] rounded-[6px] p-3 mb-6">
+                        <p class="text-[#FF6B4A] text-[11px] uppercase font-bold mb-2">Action Required</p>
+                        <h4 class="text-[18px] sm:text-[22px] font-semibold leading-snug">Review & Approve Homepage Copy
+                        </h4>
+                    </div>
+                    <div class="space-y-5">
+                        <div class="flex gap-4">
+                            <div class="w-[3px] rounded-full bg-[#FF6B4A] shrink-0"></div>
+                            <div>
+                                <p class="text-[#FF6B4A] text-[11px] uppercase font-bold mb-1">Nahara Team</p>
+                                <p class="text-[15px] text-gray-200 leading-relaxed">Finalizing Stripe integration code.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="w-[3px] rounded-full bg-[#FF6B4A] shrink-0"></div>
+                            <div>
+                                <p class="text-[#FF6B4A] text-[11px] uppercase font-bold mb-1">Nahara Team</p>
+                                <p class="text-[15px] text-gray-200 leading-relaxed">Scheduling QA session for Friday.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT CHAT -->
+                <div class="bg-white border border-[#E9E9E9] rounded-[12px] overflow-hidden">
+                    <div
+                        class="h-[60px] sm:h-[68px] px-5 sm:px-6 border-b border-[#F1F1F1] flex items-center justify-between">
+                        <h3 class="text-[12px] sm:text-[13px] uppercase tracking-[0.18em] font-bold text-black">Project
+                            Chat</h3>
+                        <div class="w-2 h-2 rounded-full bg-[#32D16D]"></div>
+                    </div>
+                    <div class="p-4 sm:p-5 space-y-5 min-h-[200px]">
+                        <div class="flex items-start gap-3">
+                            <img src="https://i.pravatar.cc/40?img=15"
+                                class="w-8 h-8 sm:w-9 sm:h-9 rounded-full object-cover shrink-0">
+                            <div class="bg-[#F7F7F7] rounded-[10px] px-3 sm:px-4 py-3 max-w-[85%]">
+                                <p class="text-[13px] sm:text-[14px] leading-relaxed text-[#222]">Hi Sarah! Just
+                                    uploaded the new copy draft. Let me know your thoughts.</p>
+                            </div>
+                        </div>
+                        <div class="flex justify-end">
+                            <div class="flex items-center gap-2 max-w-[85%]">
+                                <div class="bg-black text-white rounded-[8px] px-4 py-3 text-[13px] sm:text-[14px]">
+                                    Thanks Amara, checking it now!</div>
+                                <img src="https://i.pravatar.cc/40?img=28"
+                                    class="w-7 h-7 sm:w-8 sm:h-8 rounded-full object-cover shrink-0">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="h-[56px] border-t border-[#F1F1F1] px-4 sm:px-5 flex items-center justify-between">
+                        <input type="text" placeholder="Message team..."
+                            class="flex-1 bg-transparent outline-none text-[13px] sm:text-[14px] placeholder:text-gray-400 min-w-0">
+                        <button class="text-[#FF6B4A] text-lg ml-3"><i class="fa-solid fa-paper-plane"></i></button>
+                    </div>
+                </div>
+
+                <!-- BILLING -->
+                <div class="bg-white border border-[#E9E9E9] rounded-[12px] p-5 sm:p-6">
+                    <div class="flex items-center justify-between mb-6 sm:mb-8">
+                        <h3 class="text-[12px] sm:text-[13px] uppercase tracking-[0.18em] font-bold text-black">Billing
+                        </h3>
+                        <p class="text-[11px] uppercase tracking-[0.08em] text-gray-400 font-semibold">2 of 4 Paid</p>
+                    </div>
+                    <div class="border border-[#EEEEEE] rounded-[8px] p-4 flex items-center justify-between gap-3 mb-4">
+                        <div class="flex items-center gap-3 min-w-0">
+                            <div
+                                class="w-8 h-8 rounded-full bg-[#32D16D] flex items-center justify-center text-white text-xs shrink-0">
+                                &check;</div>
+                            <p class="font-semibold text-[14px] sm:text-[15px]">Inv #004</p>
+                        </div>
+                        <p class="text-gray-500 font-medium whitespace-nowrap">$4,500</p>
+                    </div>
+                    <div
+                        class="border border-[#F4E4DF] bg-[#FFF8F5] rounded-[8px] p-4 flex items-center justify-between gap-3 mb-5">
+                        <div class="flex items-center gap-3 min-w-0">
+                            <div
+                                class="w-8 h-8 rounded-full border border-[#FFD1C7] flex items-center justify-center text-[#FF6B4A] text-xs shrink-0">
+                                &CircleDot;</div>
+                            <p class="font-semibold text-[14px] sm:text-[15px]">Inv #005</p>
+                        </div>
+                        <div class="text-right">
+                            <p class="font-semibold text-[#FF6B4A] whitespace-nowrap">$4,500</p>
+                            <p class="text-[11px] uppercase text-[#FF6B4A] font-bold whitespace-nowrap">Due In 3 Days
+                            </p>
+                        </div>
+                    </div>
+                    <button
+                        class="w-full h-[48px] sm:h-[52px] bg-[#FF6B4A] hover:bg-[#ff5d39] transition rounded-[6px] text-white font-bold uppercase tracking-[0.08em] text-[13px]">Pay
+                        Now</button>
+                    <div class="mt-6 sm:mt-8">
+                        <div class="flex items-center justify-between mb-3">
+                            <p class="text-[11px] uppercase tracking-[0.08em] text-gray-400 font-semibold">Contract
+                                Progress</p>
+                            <p class="text-[11px] uppercase tracking-[0.08em] text-gray-400 font-semibold">$18,000 Total
+                            </p>
+                        </div>
+                        <div class="h-[4px] bg-[#ECECEC] rounded-full">
+                            <div class="w-[58%] h-full bg-[#FF6B4A] rounded-full"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white pt-16 pb-8">
+
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+
+            <!-- Top Footer -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+
+                <!-- Logo Section -->
+                <div>
+
+                    <!-- Logo -->
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-8 h-8 rounded-lg bg-[#ff6b4a] flex items-center justify-center text-xs font-bold">
+                            N
+                        </div>
+
+                        <h2 class="text-2xl font-semibold">
+                            Nahara technology
+                        </h2>
+                    </div>
+
+                    <p class="text-gray-400 mb-6">
+                        Building better systems <br>
+                        for growing businesses.
+                    </p>
+
+                    <!-- Social Icons (Simple Version) -->
+                    <div class="flex gap-4">
+
+                        <div
+                            class="w-9 h-9 bg-white/10 rounded-md flex items-center justify-center hover:bg-white/20 cursor-pointer">
+                            in
+                        </div>
+
+                        <div
+                            class="w-9 h-9 bg-white/10 rounded-md flex items-center justify-center hover:bg-white/20 cursor-pointer">
+                            tw
+                        </div>
+
+                        <div
+                            class="w-9 h-9 bg-white/10 rounded-md flex items-center justify-center hover:bg-white/20 cursor-pointer">
+                            @
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Company -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-6">
+                        Company
+                    </h3>
+
+                    <ul class="space-y-4 text-gray-400">
+
+                        <li class="hover:text-white cursor-pointer">
+                            <a href="#"> Who We Are</a>
+                        </li>
+
+                        <li class="hover:text-white cursor-pointer">
+                            <a href="#">Our Work</a>
+                        </li>
+
+                        <li class="hover:text-white cursor-pointer">
+                            <a href="#">Careers</a>
+                        </li>
+
+                    </ul>
+                </div>
+
+
+                <!-- Services -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-6">
+                        <a href="#">Services</a>
+                    </h3>
+
+                    <ul class="space-y-4 text-gray-400">
+
+                        <li class="hover:text-white cursor-pointer">
+                            <a href="#">Custom Solutions</a>
+                        </li>
+
+                        <li class="hover:text-white cursor-pointer">
+                            <a href="#"> Growth Marketing</a>
+                        </li>
+
+                        <li class="hover:text-white cursor-pointer">
+                            <a href="#">Tech Consulting</a>
+                        </li>
+
+                    </ul>
+                </div>
+
+
+                <!-- Contact -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-6">
+                        <a href="#">Contact</a>
+                    </h3>
+
+                    <ul class="space-y-4 text-gray-400">
+
+                        <li>
+                            info@nahara.com
+                        </li>
+
+                        <li>
+                            080858584949
+                        </li>
+
+                        <li>
+                            Lagos <br>
+                            Nigeria
+                        </li>
+
+                    </ul>
+                </div>
+
+            </div>
+
+
+            <!-- Bottom Footer -->
+            <div
+                class="border-t border-white/10 mt-12 pt-6 flex flex-col md:flex-row justify-between items-center text-gray-400">
+
+                <p>
+                    &copy; 2026 Nahara . All rights reserved.
+                </p>
+
+                <div class="flex gap-6 mt-4 md:mt-0">
+
+                    <p class="hover:text-white cursor-pointer">
+                        Privacy Policy
+                    </p>
+
+                    <p class="hover:text-white cursor-pointer">
+                        Terms of Service
+                    </p>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </footer>
+
+
+
+    <script>
+        const menuBtn = document.getElementById("menu-btn");
+        const mobileMenu = document.getElementById("mobile-menu")
+        menuBtn.addEventListener("click", () => {
+            mobileMenu.classList.toggle("hidden");
+        });
+    </script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nahara | Login</title>
+    <link href="./dist/output.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Nav Wrapper -->
+    <div class="bg-black text-white">
+
+        <nav class="flex items-center justify-between px-6 lg:px-16 py-4">
+
+            <!-- Logo -->
+            <div class="flex items-center gap-2">
+
+                <div class="w-8 h-8 rounded-lg bg-[#ff6b4a] flex items-center justify-center text-xs font-bold">
+                    N
+                </div>
+
+                <h1 class="text-lg font-semibold">
+                    <a href="index.html">Nahara</a>
+                </h1>
+
+            </div>
+
+            <!-- Right Side -->
+            <div class="flex items-center gap-8">
+
+                <ul class="hidden md:flex items-center gap-10 text-gray-300">
+                    <li class="hover:text-white"><a href="service.html">Services</a></li>
+                    <li class="hover:text-white"><a href="work.html">Work</a></li>
+                    <li class="hover:text-white"><a href="about.html">About</a></li>
+                    <li class="hover:text-white"><a href="contact.html">Contact</a></li>
+                </ul>
+
+                <button class="hidden md:block text-[#ff6b4a] px-5 py-2 rounded-md font-medium border border-[#ff6b4a]">
+                    <a href="login.html"> Get Started</a>
+                </button>
+
+
+
+
+                <button id="menu-btn" class="md:hidden text-2xl">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+            </div>
+
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden flex flex-col gap-6 px-6 pb-6 text-gray-300">
+
+                <a href="service.html" class="hover:text-white">Services</a>
+                <a href="work.html" class="hover:text-white">Work</a>
+                <a href="about.html" class="hover:text-white">About</a>
+                <a href="contact.html" class="hover:text-white">Contact</a>
+
+                <button class=" text-[#ff6b4a] py-2 px-5 rounded-md font-medium border border-[#ff6b4a]">
+                    <a href="login.html">Get Started</a>
+                </button>
+
+            </div>
+
+        </nav>
+        <section class="min-h-screen grid lg:grid-cols-2">
+
+            <!-- ================= LEFT SIDE ================= -->
+            <div class="relative bg-black text-white p-10 lg:p-16 flex flex-col justify-between">
+
+                <!-- subtle gradient glow -->
+                <div class="absolute inset-0 
+  bg-[radial-gradient(circle_at_top,#ff6b4a33,transparent_40%)]"></div>
+
+                <!-- content wrapper -->
+                <div class="relative z-10">
+
+                    <!-- logo -->
+                    <div class="flex items-center gap-3 mb-16">
+                        <div
+                            class="w-9 h-9 bg-white text-black rounded-md flex items-center justify-center font-semibold">
+                            N
+                        </div>
+                        <span class="font-semibold text-lg">Nahara</span>
+                    </div>
+
+                    <!-- headline -->
+                    <h1 class="text-4xl lg:text-5xl font-bold leading-tight mb-6 max-w-md">
+                        Building systems that help ideas
+                        <span class="text-orange-500">travel</span>,
+                        <span class="text-orange-500">connect</span>,
+                        and last.
+                    </h1>
+
+                    <p class="text-gray-400 max-w-md mb-16">
+                        Your dedicated portal for project oversight and real-time collaboration.
+                    </p>
+
+                </div>
+
+                <!-- bottom features -->
+                <div class="relative z-10 border-t border-[#1c2f44] pt-10 flex gap-10">
+
+                    <div class="text-center">
+                        <div class="w-10 h-10 bg-[#0b2236] rounded-md flex items-center justify-center mb-2">
+                            <i class="fa-solid fa-arrow-trend-up"></i>
+                        </div>
+                        <p class="text-sm text-gray-400">Track Progress</p>
+                    </div>
+
+                    <div class="text-center">
+                        <div class="w-10 h-10 bg-[#0b2236] rounded-md flex items-center justify-center mb-2">
+                            <i class="fa-solid fa-file "></i>
+                        </div>
+                        <p class="text-sm text-gray-400">View Deliverables</p>
+                    </div>
+
+                    <div class="text-center">
+                        <div class="w-10 h-10 bg-[#0b2236] rounded-md flex items-center justify-center mb-2">
+                            <i class="fa-brands fa-rocketchat"></i>
+                        </div>
+                        <p class="text-sm text-gray-400">Communicate</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= RIGHT SIDE ================= -->
+            <div class="bg-[#f7f7f7] flex items-center justify-center px-6">
+
+                <div class="w-full max-w-md">
+
+                    <!-- heading -->
+                    <h2 class="text-2xl font-semibold mb-2">Welcome Back</h2>
+
+                    <p class="text-gray-500 text-sm mb-8">
+                        Log in to your client portal to track your project progress.
+                    </p>
+
+                    <!-- email -->
+                    <div class="mb-5">
+                        <label class="text-sm text-gray-600">Email address</label>
+                        <input type="email" placeholder="name@company.com"
+                            class="w-full mt-1 px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-orange-400">
+                    </div>
+
+                    <!-- password -->
+                    <div class="mb-5">
+                        <label class="text-sm text-gray-600">Password</label>
+                        <input type="password" placeholder="••••••••"
+                            class="w-full mt-1 px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-orange-400">
+                    </div>
+
+                    <!-- remember -->
+                    <div class="flex justify-between items-center text-sm mb-6">
+                        <label class="flex items-center gap-2 text-gray-600">
+                            <input type="checkbox">
+                            Remember me
+                        </label>
+
+                        <a href="#" class="text-orange-500">Forgot password?</a>
+                    </div>
+
+                    <!-- login button -->
+                    <button class="w-full bg-black text-white py-3 rounded-md shadow-md mb-6">
+                        <a href="client-dashboard.html">Log in</a>
+                    </button>
+
+                    <!-- divider -->
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="flex-1 h-px bg-gray-300"></div>
+                        <span class="text-gray-400 text-sm">or</span>
+                        <div class="flex-1 h-px bg-gray-300"></div>
+                    </div>
+
+                    <!-- google button -->
+
+                    <button
+                        class="w-full border border-gray-300 py-3 rounded-md bg-white flex items-center justify-center gap-3">
+
+                        <i class="fa-brands fa-google"></i>
+                        Sign in with Google
+                    </button>
+
+                    <!-- footer text -->
+                    <p class="text-center text-gray-500 text-sm mt-6">
+                        New client? Your project manager will set up your account.
+                        <a href="#" class="text-orange-500">Contact us</a>
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <script>
+            const menuBtn = document.getElementById("menu-btn");
+            const mobileMenu = document.getElementById("mobile-menu")
+            menuBtn.addEventListener("click", () => {
+                mobileMenu.classList.toggle("hidden");
+            });
+        </script>
+</body>
+
+</html>

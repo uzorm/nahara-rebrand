@@ -10,15 +10,17 @@
 </head>
 
 <body>
-    <div class="bg-[#071a2c] text-white">
+    <div class="bg-black text-white">
 
 
-        <nav class="flex items-center justify-between px-6 lg:px-16 py-2 h-16">
+        <nav class="flex items-center justify-between px-6 lg:px-16 py-4">
 
             <!-- Logo -->
             <div class="flex items-center gap-2">
 
-                <img src="images/nahara.png" alt="Nexvia Logo" class="w-10 h-10 object-contain" />
+                <div class="w-8 h-8 rounded-lg bg-[#ff6b4a] flex items-center justify-center text-xs font-bold">
+                    N
+                </div>
 
                 <h1 class="text-lg font-semibold">
                     <a href="index.html">Nahara</a>
@@ -32,12 +34,12 @@
                 <ul class="hidden md:flex items-center gap-10 text-gray-300">
                     <li class="hover:text-white"><a href="service.html">Services</a></li>
                     <li class="hover:text-white"><a href="work.html">Work</a></li>
-                    <li class="hover:text-white">About</li>
-                    <li class="hover:text-white">Contact</li>
+                    <li class="hover:text-white"><a href="about.html">About</a></li>
+                    <li class="hover:text-white"><a href="contact.html">Contact</a></li>
                 </ul>
 
-                <button class="hidden md:block bg-teal-400 text-black px-5 py-2 rounded-md font-medium">
-                    Get Started
+                <button class="hidden md:block text-[#ff6b4a] px-5 py-2 rounded-md font-medium border border-[#ff6b4a]">
+                    <a href="login.html"> Get Started</a>
                 </button>
 
                 <button id="menu-btn" class="md:hidden text-2xl">
@@ -48,15 +50,15 @@
 
 
             <!-- Mobile Menu -->
-            <div id="mobile-menu" class="hidden md:hidden flex flex-col gap-6 px-6 pb-6 text-gray-300">
+            <div id="mobile-menu" class="hidden md:hidden flex flex-col gap-6 px-6 pb-6 ">
 
                 <a href="service.html" class="hover:text-white">Services</a>
                 <a href="work.html" class="hover:text-white">Work</a>
-                <a href="#" class="hover:text-white">About</a>
-                <a href="#" class="hover:text-white">Contact</a>
+                <a href="about.html" class="hover:text-white">About</a>
+                <a href="contact.html" class="hover:text-white">Contact</a>
 
-                <button class="bg-teal-400 text-black py-2 rounded-md font-medium">
-                    Get Started
+                <button class=" text-[#ff6b4a] px-5 py-2 rounded-md font-medium border border-[#ff6b4a]">
+                    <a href="login.html">Get Started</a>
                 </button>
 
             </div>
@@ -64,267 +66,509 @@
         </nav>
     </div>
 
-    <!--Hero section-->
-    <section class="text-center py-24 px-6 lg:px-20 bg-[#071a2c] text-white">
-        <h1 class="text-4xl md:text-6xl font-bold leading-tight">
-            We Build Systems That
-            <br>
-            <span class="bg-gradient-to-r from-teal-400 to-blue-400 text-transparent bg-clip-text">
-                Learn, Grow & Scale
-            </span>
-            Your
-            <br>
-            Business
-        </h1>
-        <p class="text-gray-400 mt-6 max-w-2xl mx-auto">
-            We provide modern digital solutions to help business grow faster,
-            improve efficiency and scale without limits.
 
-        </p>
-        <!--buttons-->
-        <div class="flex justify-center gap-4 mt-8">
-            <button class="bg-teal-400 text-black px-6 py-3 rounded-md font-medium hover:bg-teal-300">
-                Get started
-            </button>
-            <button class="border border-gray-600 px-6 py-3 rounded-md hover:border-white">
-                View Portfolio
-            </button>
+
+
+    <!-- HERO SECTION -->
+    <section class="relative overflow-hidden bg-black text-white border-b border-white/10">
+
+        <!-- Glow -->
+        <div class="absolute top-[-250px] right-[-150px] w-[700px] h-[700px] bg-[#ff5c39]/20 blur-[160px] rounded-full">
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-6 lg:px-10">
+
+
+            <!-- HERO CONTENT -->
+            <div class="py-24 lg:py-32 text-center">
+
+                <!-- Badge -->
+                <div
+                    class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-[#ff6b4a]/40 bg-[#ff6b4a]/10 text-[#ff7c60] text-xs font-semibold mb-10">
+
+                    <span class="w-2 h-2 rounded-full bg-[#ff6b4a]"></span>
+
+                    NOW ONBOARDING FOR Q4
+
+                </div>
+
+
+
+                <!-- Heading -->
+                <h1 class="text-5xl md:text-7xl font-extrabold leading-[1.05] max-w-5xl mx-auto">
+
+                    We Build Systems That
+
+                    <span class="text-[#ff6b4a]">
+                        Launch, Grow
+                    </span>
+
+                    & Scale Your Business
+
+                </h1>
+
+
+
+                <!-- Paragraph -->
+                <p class="max-w-3xl mx-auto text-white/60 text-lg leading-8 mt-8">
+
+                    Stop relying on chaotic agencies. We engineer growth
+                    infrastructure, product teams, and technical systems used by
+                    Africa's top 1% founders.
+
+                </p>
+
+
+
+                <!-- Buttons -->
+                <div class="flex flex-col sm:flex-row justify-center gap-5 mt-12">
+
+                    <button
+                        class="bg-[#ff6b4a] hover:bg-[#ff5c39] transition text-white px-8 py-4 rounded-xl font-semibold shadow-lg shadow-[#ff6b4a]/20">
+
+                        See Our Systems &rarr;
+
+                    </button>
+
+                    <button
+                        class="border border-white/10 hover:border-white/30 transition px-8 py-4 rounded-xl font-semibold bg-white/5">
+
+                        Book a Free Strategy Call
+
+                    </button>
+
+                </div>
+
+
+
+                <!-- Divider -->
+                <div class="mt-20 border-t border-white/10 pt-8">
+
+                    <p class="text-[11px] uppercase tracking-[0.2em] text-white/30 mb-6">
+
+                        Trusted Infrastructure Partner For 20+ African Founders
+
+                    </p>
+
+
+                    <!-- Logos -->
+                    <div class="flex flex-wrap justify-center gap-10 text-white/50 font-semibold">
+
+                        <span>PayStack</span>
+                        <span>Flutterwave</span>
+                        <span>Kobo360</span>
+                        <span>Sendy</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
         </div>
 
     </section>
-    <hr>
 
-    </div>
 
-    <section class="bg-gray-50 py-20 px-6 lg:px-16">
+
+    <!-- CHAOS VS CLARITY -->
+    <section class="py-28 bg-[#F5F5F5]">
+
+        <div class="max-w-6xl mx-auto px-6">
+
+            <div class="text-center mb-16">
+
+                <h2 class="text-4xl font-bold mb-4">
+                    Chaos vs. Clarity
+                </h2>
+
+                <p class="text-gray-500">
+                    Why high-growth companies switch to Nahara.
+                </p>
+
+            </div>
+
+
+
+            <div class="grid lg:grid-cols-2 gap-10">
+
+                <!-- Left -->
+                <div class="bg-white border border-[#ECECEC] rounded-2xl p-10 shadow-sm">
+
+                    <div class="flex items-center gap-3 mb-8">
+
+                        <div class="w-10 h-10 rounded-xl bg-[#FFE9E4] flex items-center justify-center">
+
+                            <i class="fa-solid fa-triangle-exclamation text-[#ff6b4a]"></i>
+
+                        </div>
+
+                        <h3 class="text-2xl font-bold">
+                            The Agency Problem
+                        </h3>
+
+                    </div>
+
+
+                    <ul class="space-y-5 text-gray-500">
+
+                        <li class="flex gap-4">
+                            <span class="text-[#ff6b4a]"><i class="fa-solid fa-xmark"></i></span>
+                            Missed deadlines and “spaghetti code”
+                        </li>
+
+                        <li class="flex gap-4">
+                            <span class="text-[#ff6b4a]"><i class="fa-solid fa-xmark"></i></span>
+                            Ghosting after the project
+                        </li>
+
+                        <li class="flex gap-4">
+                            <span class="text-[#ff6b4a]"><i class="fa-solid fa-xmark"></i></span>
+                            No documentation or scalability plan
+                        </li>
+
+                        <li class="flex gap-4">
+                            <span class="text-[#ff6b4a]"><i class="fa-solid fa-xmark"></i></span>
+                            Hidden costs and scope creep
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+
+                <!-- Right -->
+                <div class="relative bg-black text-white rounded-2xl p-10 overflow-hidden shadow-2xl">
+
+                    <!-- Glow -->
+                    <div
+                        class="absolute top-[-100px] right-[-100px] w-[280px] h-[280px] bg-[#ff6b4a]/20 blur-[120px] rounded-full">
+                    </div>
+
+
+                    <div class="relative">
+
+                        <div class="flex items-center gap-3 mb-8">
+
+                            <div class="w-10 h-10 rounded-xl bg-[#ff6b4a]/20 flex items-center justify-center">
+
+                                <i class="fa-solid fa-shield text-[#ff6b4a]"></i>
+
+                            </div>
+
+                            <h3 class="text-2xl font-bold">
+                                The Nahara System
+                            </h3>
+
+                        </div>
+
+
+
+                        <ul class="space-y-5 text-white/80">
+
+                            <li class="flex gap-4">
+                                <span class="text-[#ff6b4a]"><i class="fa-solid fa-circle-dot"></i></span>
+                                Milestone-based delivery & payments
+                            </li>
+
+                            <li class="flex gap-4">
+                                <span class="text-[#ff6b4a]"><i class="fa-solid fa-circle-dot"></i></span>
+                                Scalable architecture from Day 1
+                            </li>
+
+                            <li class="flex gap-4">
+                                <span class="text-[#ff6b4a]"><i class="fa-solid fa-circle-dot"></i></span>
+                                Dedicated product team & support
+                            </li>
+
+                            <li class="flex gap-4">
+                                <span class="text-[#ff6b4a]"><i class="fa-solid fa-circle-dot"></i></span>
+                                Transparent Client Portal Dashboard
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- GROWTH ECOSYSTEM SECTION -->
+    <section class="bg-[#f7f7f7] py-24 px-6 lg:px-16">
+
+        <!-- Top -->
+        <div class="flex items-center justify-between mb-14">
+
+            <div>
+                <h2 class="text-[40px] leading-tight font-bold text-[#111111]">
+                    The Growth Ecosystem
+                </h2>
+
+                <p class="text-gray-500 mt-3 text-[17px]">
+                    A progressive system designed to take you from idea to IPO.
+                </p>
+            </div>
+
+            <!-- Arrows -->
+            <div class="hidden md:flex items-center gap-5 text-gray-400">
+
+                <button
+                    class="w-10 h-10 rounded-full border border-gray-300 flex items-center justify-center hover:bg-white transition">
+                    <i class="fa-solid fa-arrow-left text-sm"></i>
+                </button>
+
+                <button
+                    class="w-10 h-10 rounded-full border border-gray-300 flex items-center justify-center hover:bg-white transition">
+                    <i class="fa-solid fa-arrow-right text-sm"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6">
+
+            <!-- CARD 1 -->
+            <div class="bg-white border border-[#ececec] rounded-2xl p-7">
+
+                <div class="flex items-center justify-between mb-10">
+
+                    <div class="w-10 h-10 rounded-full bg-black flex items-center justify-center">
+                        <span class="text-[#ff6b4a]"> 1</span>
+                    </div>
+
+
+                </div>
+
+                <h3 class="text-[22px] font-semibold text-black">
+                    Foundation
+                </h3>
+
+                <p class="text-gray-500 text-[15px] mt-3 leading-relaxed">
+                    MVP Scope & Technical Audit
+                </p>
+
+                <p class="mt-12 text-[#ff6b4a] font-semibold">
+                    From $2,500
+                </p>
+
+            </div>
+
+
+
+            <!-- CARD 2 -->
+            <div class="bg-white border border-[#ececec] rounded-2xl p-7">
+
+                <div class="flex items-center justify-between mb-10">
+
+                    <div class="w-10 h-10 rounded-full bg-black flex items-center justify-center">
+                        <span class="text-[#ff6b4a]"> 2</span>
+                    </div>
+
+
+                </div>
+
+                <h3 class="text-[22px] font-semibold text-black">
+                    Launch
+                </h3>
+
+                <p class="text-gray-500 text-[15px] mt-3 leading-relaxed">
+                    Core Platform Development
+                </p>
+
+                <p class="mt-12 text-[#ff6b4a] font-semibold">
+                    From $5,000
+                </p>
+
+            </div>
+
+
+
+            <!-- ACTIVE CARD -->
+            <div
+                class="relative bg-black rounded-2xl p-7 border border-[#ff6b4a] shadow-2xl shadow-[#ff6b4a]/20 overflow-hidden">
+
+                <!-- Glow -->
+                <div class="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(255,107,74,0.25),transparent_60%)]">
+                </div>
+
+                <!-- Badge -->
+                <div
+                    class="absolute top-5 right-5 bg-[#ff6b4a] text-white text-[10px] px-3 py-1 rounded-full uppercase tracking-[0.15em] font-semibold">
+                    Popular
+                </div>
+
+                <div class="relative z-10">
+
+                    <div class="flex items-center justify-between mb-10">
+
+                        <div
+                            class="w-10 h-10 rounded-full bg-white border border-[#ff6b4a] flex items-center justify-center">
+                            <span class="text-black">3</span>
+                        </div>
+
+
+
+                    </div>
+
+                    <h3 class="text-[22px] font-semibold text-white">
+                        Growth
+                    </h3>
+
+                    <p class="text-gray-400 text-[15px] mt-3 leading-relaxed">
+                        Retainer Operations & Optimization
+                    </p>
+
+                    <p class="mt-12 text-[#ff6b4a] font-semibold">
+                        From $15,000
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- CARD 4 -->
+            <div class="bg-white border border-[#ececec] rounded-2xl p-7">
+
+                <div class="flex items-center justify-between mb-10">
+
+                    <div class="w-10 h-10 rounded-full bg-black flex items-center justify-center">
+                        <span class="text-[#ff6b4a]"> 4</span>
+                    </div>
+
+
+                </div>
+
+                <h3 class="text-[22px] font-semibold text-black">
+                    Scale
+                </h3>
+
+                <p class="text-gray-500 text-[15px] mt-3 leading-relaxed">
+                    Infrastructure & DevOps
+                </p>
+
+                <p class="mt-12 text-[#ff6b4a] font-semibold">
+                    Custom
+                </p>
+
+            </div>
+
+
+
+            <!-- CARD 5 -->
+            <div class="bg-white border border-[#ececec] rounded-2xl p-7">
+
+                <div class="flex items-center justify-between mb-10">
+
+                    <div class="w-10 h-10 rounded-full bg-[#ff6b4a] flex items-center justify-center">
+                        <span class="text-white"> 5</span>
+                    </div>
+
+                </div>
+
+                <h3 class="text-[22px] font-semibold text-black">
+                    Product Team
+                </h3>
+
+                <p class="text-gray-500 text-[15px] mt-3 leading-relaxed">
+                    Dedicated Engineers PMs
+                </p>
+
+                <p class="mt-12 text-[#ff6b4a] font-semibold">
+                    Retainer
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- HOW WE ENGAGE -->
+    <section class="bg-white py-28 px-6 lg:px-16">
 
         <!-- Heading -->
         <div class="text-center mb-16">
 
-            <h2 class="text-3xl font-semibold text-gray-900">
-                Chaos vs. Clarity
-            </h2>
-
-            <p class="text-gray-500 mt-2">
-                An Agency Dilemma Solved.
+            <p class="text-[#ff6b4a] uppercase tracking-[0.25em] text-[11px] font-semibold mb-5">
+                Process
             </p>
 
-        </div>
-
-
-        <!-- Cards -->
-        <div class="grid md:grid-cols-2 gap-8">
-
-            <!-- Left Card -->
-            <div class="bg-white p-8 rounded-xl shadow-sm">
-
-                <h3 class="font-semibold text-lg mb-6">
-                    The Agency Problem
-                </h3>
-
-                <ul class="space-y-4 text-gray-600">
-
-                    <li class="flex items-center gap-3">
-                        <i class="fa-solid fa-xmark text-red-500"></i>
-                        Poor communication & delays
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                        <i class="fa-solid fa-xmark text-red-500"></i>
-                        Lack of technical expertise
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                        <i class="fa-solid fa-xmark text-red-500"></i>
-                        Generic solutions
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                        <i class="fa-solid fa-xmark text-red-500"></i>
-                        Costly process
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                        <i class="fa-solid fa-xmark text-red-500"></i>
-                        No real results
-                    </li>
-
-                </ul>
-
-            </div>
-
-
-            <!-- Right Card -->
-            <div class="bg-[#071a2c] text-white p-8 rounded-xl shadow-lg">
-
-                <h3 class="font-semibold text-lg mb-6">
-                    The Nahara System
-                </h3>
-
-                <ul class="space-y-4">
-
-                    <li class="flex items-center gap-3">
-                        <i class="fa-solid fa-check text-teal-400"></i>
-                        Clear communication
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                        <i class="fa-solid fa-check text-teal-400"></i>
-                        Specialized experts
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                        <i class="fa-solid fa-check text-teal-400"></i>
-                        Custom solutions
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                        <i class="fa-solid fa-check text-teal-400"></i>
-                        Efficient process
-                    </li>
-
-                    <li class="flex items-center gap-3">
-                        <i class="fa-solid fa-check text-teal-400"></i>
-                        Tangible results
-                    </li>
-
-                </ul>
-
-            </div>
-
-        </div>
-
-    </section>
-
-    <section class="bg-gray-100 py-20 px-6 lg:px-16">
-
-        <div class="mb-10">
-
-            <h2 class="text-2xl font-semibold">
-                The Growth Ecosystem
-            </h2>
-
-            <p class="text-gray-500">
-                A proven four-stage system to accelerate growth.
-            </p>
-
-        </div>
-
-
-        <!-- Cards -->
-        <div class="grid md:grid-cols-5 gap-6">
-
-            <div class="bg-white p-6 rounded-xl shadow-sm">
-                <h3 class="font-semibold">Founder</h3>
-                <p class="text-sm text-gray-500 mt-2">
-                    Plan & validate your idea
-                </p>
-            </div>
-
-            <div class="bg-white p-6 rounded-xl shadow-sm">
-                <h3 class="font-semibold">Launch</h3>
-                <p class="text-sm text-gray-500 mt-2">
-                    Develop & launch MVP
-                </p>
-            </div>
-
-            <div class="bg-[#071a2c] text-white p-6 rounded-xl shadow-lg">
-                <h3 class="font-semibold">Growth</h3>
-                <p class="text-sm text-gray-300 mt-2">
-                    Scale & optimize
-                </p>
-            </div>
-
-            <div class="bg-white p-6 rounded-xl shadow-sm">
-                <h3 class="font-semibold">Scale</h3>
-                <p class="text-sm text-gray-500 mt-2">
-                    Expand growth
-                </p>
-            </div>
-
-            <div class="bg-white p-6 rounded-xl shadow-sm">
-                <h3 class="font-semibold">Pro Act Team</h3>
-                <p class="text-sm text-gray-500 mt-2">
-                    Dedicated support
-                </p>
-            </div>
-
-        </div>
-
-    </section>
-
-    <section class="bg-white py-20 px-6 lg:px-16">
-
-        <div class="text-center mb-16">
-
-            <p class="text-teal-500 text-sm">
-                How We Work
-            </p>
-
-            <h2 class="text-3xl font-semibold">
+            <h2 class="text-[42px] font-bold text-[#111111]">
                 How We Engage
             </h2>
 
         </div>
 
 
-        <div class="grid md:grid-cols-3 gap-10 text-center">
+        <!-- Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
 
-            <!-- Card 1 -->
-            <div>
+            <!-- CARD -->
+            <div class="bg-[#fafafa] border border-[#ededed] rounded-2xl p-10 text-center">
 
-                <div class="bg-gray-100 w-14 h-14 mx-auto rounded-lg flex items-center justify-center mb-4">
-                    <i class="fa-solid fa-chart-line"></i>
+                <div class="w-16 h-16 rounded-2xl bg-[#fff3ef] mx-auto flex items-center justify-center mb-8">
+                    <i class="fa-solid fa-file-lines text-[#ff6b4a] text-xl"></i>
                 </div>
 
-                <h3 class="font-semibold mb-2">
+                <h3 class="text-[24px] font-semibold text-black mb-5">
                     01. Strategic Audit
                 </h3>
 
-                <p class="text-gray-500 text-sm">
-                    In-depth analysis of your business, market <br>
-                    and goals, We create a tailored <br>
-                    plan to set the foundation for success.
+                <p class="text-gray-500 leading-relaxed text-[15px]">
+                    We analyze your current stack and requirements to identify bottlenecks and define the technical
+                    roadmap.
                 </p>
 
             </div>
 
 
-            <!-- Card 2 -->
-            <div>
 
-                <div class="bg-gray-100 w-14 h-14 mx-auto rounded-lg flex items-center justify-center mb-4">
-                    <i class="fa-solid fa-wrench"></i>
+            <!-- CARD -->
+            <div class="bg-[#fafafa] border border-[#ededed] rounded-2xl p-10 text-center">
+
+                <div class="w-16 h-16 rounded-2xl bg-[#fff3ef] mx-auto flex items-center justify-center mb-8">
+                    <i class="fa-solid fa-wrench text-[#ff6b4a] text-xl"></i>
                 </div>
 
-                <h3 class="font-semibold mb-2">
+                <h3 class="text-[24px] font-semibold text-black mb-5">
                     02. Agile Build
                 </h3>
 
-                <p class="text-gray-500 text-sm">
-                    Develop and lauch your MVP using <br>
-                    agile methodology ensuring a robust, <br>
-                    and scalable solution tailores to your resets.
+                <p class="text-gray-500 leading-relaxed text-[15px]">
+                    Our team builds and iterates with full transparency using weekly sprint updates and client reviews.
                 </p>
 
             </div>
 
 
-            <!-- Card 3 -->
-            <div>
 
-                <div class="bg-gray-100 w-14 h-14 mx-auto rounded-lg flex items-center justify-center mb-4">
-                    <i class="fa-solid fa-rocket"></i>
+            <!-- CARD -->
+            <div class="bg-[#fafafa] border border-[#ededed] rounded-2xl p-10 text-center">
+
+                <div class="w-16 h-16 rounded-2xl bg-[#fff3ef] mx-auto flex items-center justify-center mb-8">
+                    <i class="fa-solid fa-rocket text-[#ff6b4a] text-xl"></i>
                 </div>
 
-                <h3 class="font-semibold mb-2">
-                    03. Iterate & Scale
+                <h3 class="text-[24px] font-semibold text-black mb-5">
+                    03. Handover & Scale
                 </h3>
 
-                <p class="text-gray-500 text-sm">
-                    Continuously improve and scale system <br>
-                    through data all won insights and <br>
-                    optimizations for sustained growth.
+                <p class="text-gray-500 leading-relaxed text-[15px]">
+                    We deploy to production and either hand over the codebase clearly or continue as your product team.
                 </p>
 
             </div>
@@ -333,222 +577,353 @@
 
     </section>
 
-    <!-- Transparency Section -->
-    <section class="bg-gradient-to-r from-[#071B34] to-[#020617] text-white py-20">
-        <div class="max-w-7xl mx-auto px-6 lg:px-8">
 
-            <div class="grid lg:grid-cols-2 gap-12 items-center">
 
-                <!-- Left Content -->
-                <div>
+    <!-- TRANSPARENCY SECTION -->
+    <section class="relative overflow-hidden bg-black py-28 px-6 lg:px-16 text-white">
 
-                    <h2 class="text-4xl font-semibold leading-tight mb-6">
-                        Total Transparency. <br>
-                        Real-Time Tracking.
-                    </h2>
+        <!-- Background Glow -->
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_right,rgba(255,107,74,0.18),transparent_35%)]"></div>
 
-                    <p class="text-gray-400 mb-8">
-                        Track your project's progress with complete transparency.
-                        We provide detailed, real-time data so you always know how
-                        your project is advancing.
-                    </p>
+        <div class="relative z-10 grid lg:grid-cols-2 gap-20 items-center">
 
-                    <!-- Stats -->
-                    <div class="flex gap-10 mb-10">
+            <!-- LEFT -->
+            <div>
 
-                        <div>
-                            <h3 class="text-3xl font-semibold text-teal-400">30-60</h3>
-                            <p class="text-gray-400 text-sm">Lead Conversion %</p>
+                <h2 class="text-[52px] leading-[1.1] font-bold mb-8">
+                    Total Transparency. <br>
+                    Real-Time Tracking.
+                </h2>
+
+                <p class="text-gray-400 text-[17px] leading-relaxed max-w-xl">
+                    Never wonder “what are they working on?” again.
+                    Our custom client portal gives you a live view
+                    of sprints, tasks, and deployment status.
+                </p>
+
+
+                <!-- STATS -->
+                <div class="flex gap-14 mt-14 mb-14 flex-wrap">
+
+                    <div>
+                        <h3 class="text-[42px] font-bold text-[#ff6b4a]">
+                            30-60
+                        </h3>
+
+                        <p class="text-gray-500 uppercase text-xs tracking-[0.2em] mt-2">
+                            Day Delivery
+                        </p>
+                    </div>
+
+
+                    <div>
+                        <h3 class="text-[42px] font-bold text-[#ff6b4a]">
+                            95%
+                        </h3>
+
+                        <p class="text-gray-500 uppercase text-xs tracking-[0.2em] mt-2">
+                            Retention Rate
+                        </p>
+                    </div>
+
+
+                    <div>
+                        <h3 class="text-[42px] font-bold text-[#ff6b4a]">
+                            20+
+                        </h3>
+
+                        <p class="text-gray-500 uppercase text-xs tracking-[0.2em] mt-2">
+                            Systems Live
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <!-- TESTIMONIALS -->
+                <div class="space-y-5">
+
+                    <div class="bg-[#111111] border border-[#232323] rounded-2xl p-5">
+
+                        <p class="text-gray-300 leading-relaxed">
+                            “Nahara built our entire fintech backend in 3 months.
+                            The structure they brought was a game changer.”
+                        </p>
+
+                        <p class="text-[#ff6b4a] mt-4 text-sm font-semibold">
+                            Amara • CEO, Fintech Startup
+                        </p>
+
+                    </div>
+
+
+                    <div class="bg-[#111111] border border-[#232323] rounded-2xl p-5">
+
+                        <p class="text-gray-300 leading-relaxed">
+                            “Finally, a dev agency that thinks like a product team.
+                            The portal kept us aligned every week.”
+                        </p>
+
+                        <p class="text-[#ff6b4a] mt-4 text-sm font-semibold">
+                            Ezra • Founder, Logistics Platform
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- RIGHT DASHBOARD -->
+            <div>
+
+                <div class="bg-[#0f0f10] border border-[#2a2a2a] rounded-[30px] p-8 shadow-2xl shadow-[#ff6b4a]/10">
+
+                    <!-- TOP -->
+                    <div class="flex items-center justify-between mb-8">
+
+                        <div class="flex items-center gap-3">
+
+                            <div class="w-3 h-3 rounded-full bg-[#46d37b]"></div>
+
+                            <p class="text-gray-400 text-sm">
+                                portal.nahara.tech/dashboard
+                            </p>
+
                         </div>
 
-                        <div>
-                            <h3 class="text-3xl font-semibold text-teal-400">95%</h3>
-                            <p class="text-gray-400 text-sm">Client Satisfaction</p>
+                        <span class="bg-[#123423] text-[#46d37b] text-xs px-4 py-2 rounded-full">
+                            On Track
+                        </span>
+
+                    </div>
+
+
+
+                    <!-- TITLE -->
+                    <h3 class="text-[28px] font-bold mb-8">
+                        Project Overview: FinTech Core
+                    </h3>
+
+
+
+                    <!-- Progress -->
+                    <div class="mb-10">
+
+                        <div class="flex justify-between mb-3 text-sm text-gray-400">
+                            <span>System Infrastructure Migration</span>
+                            <span>85%</span>
                         </div>
 
-                        <div>
-                            <h3 class="text-3xl font-semibold text-teal-400">20+</h3>
-                            <p class="text-gray-400 text-sm">Projects Completed</p>
+                        <div class="w-full h-3 bg-[#1f1f20] rounded-full overflow-hidden">
+
+                            <div class="h-full w-[85%] bg-gradient-to-r from-[#ff6b4a] to-[#ff8f74] rounded-full"></div>
+
                         </div>
 
                     </div>
+
+
+
+                    <!-- CARDS -->
+                    <div class="grid grid-cols-2 gap-5 mb-8">
+
+                        <div class="bg-[#141414] border border-[#232323] rounded-2xl p-5">
+
+                            <p class="text-gray-500 text-sm">
+                                Active Users
+                            </p>
+
+                            <h4 class="text-[28px] font-bold mt-2">
+                                2 Pending
+                            </h4>
+
+                        </div>
+
+
+                        <div class="bg-[#141414] border border-[#232323] rounded-2xl p-5">
+
+                            <p class="text-gray-500 text-sm">
+                                Sprint Status
+                            </p>
+
+                            <h4 class="text-[28px] font-bold mt-2 text-[#ff6b4a]">
+                                In Review
+                            </h4>
+
+                        </div>
+
+                    </div>
+
 
 
                     <!-- Activity -->
                     <div class="space-y-4">
 
-                        <div class="bg-white/5 p-4 rounded-xl flex gap-4">
-                            <img src="https://i.pravatar.cc/40?img=1" class="w-10 h-10 rounded-full">
+                        <div
+                            class="bg-[#141414] border border-[#232323] rounded-2xl p-5 flex items-center justify-between">
+
                             <div>
-                                <p class="font-medium">Adam Richardson left feedback</p>
-                                <p class="text-sm text-gray-400">4 hours ago</p>
+                                <p class="font-semibold">
+                                    Jenna Doe pushed commit
+                                </p>
+
+                                <p class="text-gray-500 text-sm mt-1">
+                                    2m ago
+                                </p>
                             </div>
+
+                            <span class="text-[#46d37b] text-sm">
+                                Success
+                            </span>
+
                         </div>
 
 
-                        <div class="bg-white/5 p-4 rounded-xl flex gap-4">
-                            <img src="https://i.pravatar.cc/40?img=2" class="w-10 h-10 rounded-full">
+                        <div
+                            class="bg-[#141414] border border-[#232323] rounded-2xl p-5 flex items-center justify-between">
+
                             <div>
-                                <p class="font-medium">Emma Davies left feedback</p>
-                                <p class="text-sm text-gray-400">1 day ago</p>
-                            </div>
-                        </div>
+                                <p class="font-semibold">
+                                    Sarah completed ticket #492
+                                </p>
 
-                    </div>
-
-                </div>
-
-
-                <!-- Right Dashboard -->
-                <div>
-
-                    <div
-                        class="bg-gradient-to-b from-[#071A33] to-[#020617] p-6 rounded-2xl shadow-xl border border-white/10">
-
-                        <h3 class="mb-6 text-lg font-semibold">
-                            PROJECT OVERVIEW
-                        </h3>
-
-
-                        <!-- Progress -->
-                        <div class="mb-6">
-                            <div class="flex justify-between mb-2 text-sm">
-                                <span>Website Design Phase</span>
-                                <span>75%</span>
+                                <p class="text-gray-500 text-sm mt-1">
+                                    1h ago
+                                </p>
                             </div>
 
-                            <div class="w-full bg-white/10 h-2 rounded-full">
-                                <div class="bg-teal-400 h-2 rounded-full w-3/4"></div>
-                            </div>
-                        </div>
-
-
-                        <!-- Cards -->
-                        <div class="grid grid-cols-2 gap-4 mb-6">
-
-                            <div class="bg-white/5 p-4 rounded-xl">
-                                <p class="text-sm text-gray-400">Website Phase</p>
-                                <p class="font-semibold">75% Complete</p>
-                            </div>
-
-                            <div class="bg-white/5 p-4 rounded-xl">
-                                <p class="text-sm text-gray-400">Status</p>
-                                <p class="font-semibold text-teal-400">On Track</p>
-                            </div>
-
-                        </div>
-
-
-                        <!-- Activity -->
-                        <div class="space-y-3">
-
-                            <div class="bg-white/5 p-3 rounded-lg">
-                                <p class="text-sm">Adam Richardson left feedback</p>
-                            </div>
-
-                            <div class="bg-white/5 p-3 rounded-lg">
-                                <p class="text-sm">Emma Davies left feedback</p>
-                            </div>
-
-                            <div class="bg-white/5 p-3 rounded-lg">
-                                <p class="text-sm">Bug fixes completed</p>
-                            </div>
+                            <span class="text-[#ff6b4a] text-sm">
+                                Review
+                            </span>
 
                         </div>
 
                     </div>
 
                 </div>
-
 
             </div>
+
         </div>
+
     </section>
 
 
 
-    <!-- CTA Section -->
-    <section class="bg-gray-100 py-20">
-        <div class="max-w-6xl mx-auto px-6">
+    <!-- CTA SECTION -->
+    <section class="bg-[#f6f6f6] py-28 px-6 lg:px-16">
 
-            <div
-                class="grid lg:grid-cols-2 bg-gradient-to-r from-[#071B34] to-[#020617] text-white rounded-2xl overflow-hidden shadow-xl">
+        <div class="max-w-6xl mx-auto">
 
+            <div class="bg-black rounded-[32px] overflow-hidden shadow-2xl">
 
-                <!-- Left -->
-                <div class="p-10">
+                <div class="grid lg:grid-cols-2">
 
-                    <h2 class="text-3xl font-semibold mb-4">
-                        Ready to Scale Your Systems?
-                    </h2>
+                    <!-- LEFT -->
+                    <div class="relative p-12 lg:p-16 text-white overflow-hidden">
 
-                    <p class="text-gray-400 mb-6">
-                        Get in touch with us today to discuss your product, and
-                        let's start building the scalable system your business deserves.
-                    </p>
-
-
-                    <div class="space-y-3">
-
-                        <div class="flex gap-2 items-center">
-                            <span class="text-teal-400">✓</span>
-                            <p>Free consultation</p>
+                        <div
+                            class="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(255,107,74,0.2),transparent_50%)]">
                         </div>
 
-                        <div class="flex gap-2 items-center">
-                            <span class="text-teal-400">✓</span>
-                            <p>No strings attached</p>
+                        <div class="relative z-10">
+
+                            <h2 class="text-[42px] leading-tight font-bold mb-8">
+                                Ready to Scale Your Systems?
+                            </h2>
+
+                            <p class="text-gray-400 text-[17px] leading-relaxed mb-10">
+                                Schedule a 30-minute infrastructure consultation.
+                                We'll audit your stack and see if Nahara is the right partner.
+                            </p>
+
+
+                            <div class="space-y-5">
+
+                                <div class="flex items-center gap-4">
+                                    <i class="fa-solid fa-check text-[#ff6b4a]"></i>
+                                    <span>No obligation</span>
+                                </div>
+
+                                <div class="flex items-center gap-4">
+                                    <i class="fa-solid fa-check text-[#ff6b4a]"></i>
+                                    <span>Technical roadmap included</span>
+                                </div>
+
+                            </div>
+
                         </div>
+
+                    </div>
+
+
+
+                    <!-- RIGHT FORM -->
+                    <div class="bg-[#0d0d0d] border-l border-[#1d1d1d] p-12 lg:p-16">
+
+                        <form class="space-y-6">
+
+                            <div>
+
+                                <label class="text-gray-400 text-sm uppercase tracking-[0.15em]">
+                                    Full Name
+                                </label>
+
+                                <input type="text"
+                                    class="w-full h-14 mt-3 bg-black border border-[#232323] rounded-xl px-5 text-white outline-none focus:border-[#ff6b4a]">
+
+                            </div>
+
+
+                            <div>
+
+                                <label class="text-gray-400 text-sm uppercase tracking-[0.15em]">
+                                    Work Email
+                                </label>
+
+                                <input type="email"
+                                    class="w-full h-14 mt-3 bg-black border border-[#232323] rounded-xl px-5 text-white outline-none focus:border-[#ff6b4a]">
+
+                            </div>
+
+
+                            <div>
+
+                                <label class="text-gray-400 text-sm uppercase tracking-[0.15em]">
+                                    Company Website
+                                </label>
+
+                                <input type="text"
+                                    class="w-full h-14 mt-3 bg-black border border-[#232323] rounded-xl px-5 text-white outline-none focus:border-[#ff6b4a]">
+
+                            </div>
+
+
+                            <button
+                                class="w-full h-14 rounded-xl bg-[#ff6b4a] text-white font-semibold hover:bg-[#ff5b39] transition">
+
+                                Request Consultation
+
+                            </button>
+
+                        </form>
 
                     </div>
 
                 </div>
 
-
-
-                <!-- Form -->
-                <div class="p-10 bg-white/5">
-
-                    <form class="space-y-4">
-
-                        <div>
-                            <label class="text-sm">Full Name</label>
-                            <input type="text"
-                                class="w-full mt-1 p-3 rounded-lg bg-black/30 border border-white/10 focus:outline-none" />
-                        </div>
-
-
-                        <div>
-                            <label class="text-sm">Email Address</label>
-                            <input type="email"
-                                class="w-full mt-1 p-3 rounded-lg bg-black/30 border border-white/10 focus:outline-none" />
-                        </div>
-
-
-                        <div>
-                            <label class="text-sm">Message</label>
-                            <textarea rows="4"
-                                class="w-full mt-1 p-3 rounded-lg bg-black/30 border border-white/10 focus:outline-none"></textarea>
-                        </div>
-
-
-                        <button
-                            class="w-full bg-teal-400 text-black font-semibold py-3 rounded-lg hover:bg-teal-300 transition">
-                            REQUEST CONSULTATION
-                        </button>
-
-
-                    </form>
-
-                </div>
-
-
             </div>
+
         </div>
+
     </section>
+
 
     <!-- Footer -->
-    <footer class="bg-gradient-to-r from-[#020617] to-[#071B34] text-white pt-16 pb-8">
+    <footer class="bg-black text-white pt-16 pb-8">
 
         <div class="max-w-7xl mx-auto px-6 lg:px-8">
 
@@ -560,7 +935,7 @@
 
                     <!-- Logo -->
                     <div class="flex items-center gap-3 mb-4">
-                        <div class="w-10 h-10 bg-teal-500 rounded-lg flex items-center justify-center font-semibold">
+                        <div class="w-10 h-10 bg-[#ff6b4a] rounded-lg flex items-center justify-center font-semibold">
                             N
                         </div>
 
